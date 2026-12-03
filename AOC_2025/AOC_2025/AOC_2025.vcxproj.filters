@@ -19,6 +19,9 @@
     <Filter Include="Source Files\Day2">
       <UniqueIdentifier>{6249c779-1600-47c2-b788-aec2798ea5ce}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Source Files\Day 3">
+      <UniqueIdentifier>{15431828-2cc6-4a47-b9bc-a6c75f2caf60}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="Day1.cpp">
@@ -32,6 +35,9 @@
     </ClCompile>
     <ClCompile Include="Day2.cpp">
       <Filter>Source Files\Day2</Filter>
+    </ClCompile>
+    <ClCompile Include="Day3.cpp">
+      <Filter>Source Files\Day 3</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -54,6 +60,12 @@
     </Text>
     <Text Include="Day2Input.txt">
       <Filter>Source Files\Day2</Filter>
+    </Text>
+    <Text Include="Day3Example.txt">
+      <Filter>Source Files\Day 3</Filter>
+    </Text>
+    <Text Include="Day3Input.txt">
+      <Filter>Source Files\Day 3</Filter>
     </Text>
   </ItemGroup>
 </Project>

@@ -260,7 +260,7 @@ namespace AOC_2025
         PartTwo(ranges);
     }
 
-    void Solutions2025::Day2()
+    void Solutions2025::GiftShop()
     {
         ParseInput();
     }
